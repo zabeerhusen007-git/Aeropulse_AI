@@ -1,0 +1,256 @@
+{
+  "total_recovered_inr": 16378237.0,
+  "confirmed_repairs_count": 25,
+  "false_alarms_count": 17,
+  "ai_precision_pct": 59.5,
+  "thermal_threshold_delta_c": 2.8,
+  "vibration_threshold_delta_ms2": 0.21,
+  "history": [
+    {
+      "ticket_id": "SAP-PM-2026-0792",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_day": 37800.0,
+      "notes": "Yaw recalibrated by +7.4\u00b0; 190 kW power restored."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0801",
+      "turbine": "KWF3",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_day": 11700.0,
+      "notes": "Blade B hydraulic pitch cylinder replaced; asymmetry resolved."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.58\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.66\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.74\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.82\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.58\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.58\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.58\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.58\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.58\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.58\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 995332.5,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9995,332/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.66\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 930982.5,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9930,982/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.74\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 937422.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9937,422/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.82\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.9\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.98\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 1.06\u00b0."
+    }
+  ],
+  "pitch_sensitivity_threshold_deg": 1.06
+}

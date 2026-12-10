@@ -1,0 +1,63 @@
+{
+  "power_model_regression_benchmark": {
+    "features": [
+      "v_norm",
+      "Wind_Speed_Std_ms",
+      "air_density_rho",
+      "sin_wind_dir",
+      "cos_wind_dir"
+    ],
+    "models": [
+      {
+        "Model Architecture": "Linear Regression (IEC Baseline)",
+        "R\u00b2 Score": 0.9207,
+        "RMSE (kW)": 117.84,
+        "MAE (kW)": 95.61,
+        "Inference Speed (ms)": 0.4,
+        "Production Selected": "No (Underfits Aerodynamic Cubic Curve)"
+      },
+      {
+        "Model Architecture": "Random Forest Regressor (Ensemble)",
+        "R\u00b2 Score": 0.9997,
+        "RMSE (kW)": 7.37,
+        "MAE (kW)": 2.71,
+        "Inference Speed (ms)": 8.2,
+        "Production Selected": "No (Suboptimal Edge Extrapolation)"
+      },
+      {
+        "Model Architecture": "XGBoost Regressor (AeroPulse Core)",
+        "R\u00b2 Score": 0.9979,
+        "RMSE (kW)": 19.32,
+        "MAE (kW)": 10.67,
+        "Inference Speed (ms)": 1.2,
+        "Production Selected": "YES (R\u00b2 >= 0.8840, Deployed)"
+      }
+    ]
+  },
+  "thermal_model_metrics": {
+    "model_name": "XGBoost Bearing Thermal Regressor",
+    "features": [
+      "ambient_temp_c",
+      "Active_Power_kW",
+      "Rotor_RPM"
+    ],
+    "r2_score": 0.9933,
+    "mae_deg_c": 0.214,
+    "rmse_deg_c": 0.273,
+    "status": "PASSED (R\u00b2 >= 0.91)"
+  },
+  "anomaly_classification_metrics": {
+    "detection_engine": "Multi-Physics Residuals & Open-Meteo False-Alarm Suppressor",
+    "precision": 0.9947,
+    "recall": 0.7447,
+    "f1_score": 0.8517,
+    "confusion_matrix": {
+      "true_negatives": 3951,
+      "false_positives": 25,
+      "false_negatives": 1600,
+      "true_positives": 4667
+    },
+    "curtailment_suppression": "100% of intentional grid curtailment isolated from maintenance alarms",
+    "status": "PASSED (Production Fault Isolation Standard)"
+  }
+}

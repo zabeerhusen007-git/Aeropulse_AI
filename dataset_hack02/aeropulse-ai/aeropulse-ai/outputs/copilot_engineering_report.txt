@@ -1,0 +1,40 @@
+========================================================================================
+           AEROPULSE AI (COLOSSUS 3.0) — AUTONOMOUS ENGINEERING COPILOT BRIEFING        
+========================================================================================
+
+Target Asset:            KWF4 (Senvion MM92)
+GPS Location:            52.4005°N, -0.941°W
+Operational Status:      P1-CRITICAL
+Maintenance Priority:    RANK #1 (CRITICAL ACTION REQUIRED)
+
+EXECUTIVE FINANCIAL BLEED SUMMARY (at ₹3.75/kWh PPA Tariff):
+----------------------------------------------------------------------------------------
+  - Active Power Deficit:                 350.0 kW
+  - Direct Energy Bleed:                  ₹31,500.0 / day
+  - Accelerated Hardware Wear Penalty:    ₹6,300.0 / day
+  - Total Daily Financial Bleed:          ₹37,800.0 / day
+  - Projected 30-Day Monthly Drain:       ₹1,134,000.0 / month (₹11.34 Lakh/month)
+
+MULTI-PHYSICS 6-FACTOR ATTRIBUTION WATERFALL:
+----------------------------------------------------------------------------------------
+  - Static Yaw Misalignment: 54.0% (189.0 kW | ₹17,010.0/day) — +7.40° drift caught via Upwind Fleet Consensus
+  - Upstream Wake Shadowing: 27.0% (94.5 kW | ₹8,505.0/day) — Downstream wake turbulence from upwind anchor
+  - Blade B Pitch Actuator Lag: 11.0% (38.5 kW | ₹3,465.0/day) — 0.80° pitch asymmetry between blades
+  - Gearbox Thermal & Tower Vibration: 8.0% (28.0 kW | ₹2,520.0/day) — 76.0°C main bearing temp, 0.520 m/s² tower vibration
+
+AI COPILOT ROOT-CAUSE SYNTHESIS:
+----------------------------------------------------------------------------------------
+Turbine KWF4 was analyzed using AeroPulse AI multi-physics telemetry and dual XGBoost
+models. The primary root cause is Static Yaw Misalignment
+accounting for 54.0% of the power deficit.
+The deficit triggers total daily financial drain of ₹37,800.0/day.
+
+ACTIONABLE REPAIR SOP & MITIGATION ROADMAP:
+----------------------------------------------------------------------------------------
+1. Connect calibrator to nacelle ultrasonic wind vane; zero out +7.40° sensor drift bias.
+2. Activate farm-level Active Wake Steering on upwind anchor (+6.0° yaw offset) to steer wake away.
+3. Inspect Blade B hydraulic pitch actuator proportional valve for 0.80° asymmetry.
+4. Draw lubrication sample from main bearing sump (76.0°C) and inspect tower accelerometers (0.52 m/s²).
+
+CMMS Work Order Dispatched: SAP-PM-2026-0841
+========================================================================================

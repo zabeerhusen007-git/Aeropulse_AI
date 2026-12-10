@@ -1,0 +1,33 @@
+{
+  "status": "ACTIVE: Autonomous Jensen-Jim\u00e9nez Wake Steering Optimization",
+  "ambient_conditions": {
+    "wind_direction_deg": 270.0,
+    "wind_speed_ms": 10.5,
+    "ppa_tariff_inr_kwh": 3.75
+  },
+  "upstream_anchor_kwf1": {
+    "commanded_intentional_yaw_offset_deg": 6.0,
+    "baseline_power_kw": 1500.0,
+    "optimized_power_kw": 1475.5,
+    "intentional_sacrifice_kw": -24.5,
+    "sacrifice_mechanism": "Cosine-cubed aerodynamic deflection loss: P * (1 - cos\u00b3(6.0\u00b0))"
+  },
+  "downstream_beneficiaries_kwf4_kwf2": {
+    "downwind_turbines": [
+      "KWF4",
+      "KWF2"
+    ],
+    "wake_lateral_deflection_m": 74.9,
+    "baseline_collective_power_kw": 2541.6,
+    "optimized_collective_power_kw": 2708.6,
+    "recovered_power_boost_kw": 167.0,
+    "recovery_mechanism": "Wake vortex laterally steered 74.9m out of downstream rotor swept path"
+  },
+  "farm_financial_optimization": {
+    "net_farm_power_delta_kw": 142.5,
+    "net_revenue_boost_inr_day": 12825.0,
+    "net_revenue_boost_inr_month": 384750.0,
+    "net_revenue_boost_lakh_month": 3.85
+  },
+  "actionable_dispatch_command": "COMMAND SETPOINT: Broadcast +6.0\u00b0 yaw offset to KWF1 PLC. Sacrifices 24.5 kW on KWF1 to unlock +167.0 kW across downstream KWF4/KWF2. Net Farm ROI: +\u20b912,825.0/day (+\u20b9384,750.0/month)."
+}

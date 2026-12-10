@@ -1,0 +1,90 @@
+{
+  "benchmark_title": "ZephIR ZX300 Physical Continuous-Wave Laser LiDAR vs. AeroPulse $0 Virtual LiDAR",
+  "dataset_source": "Hill of Towie Wind Farm Laser LiDAR Benchmark (Zenodo Record 3218844)",
+  "total_benchmark_records": 1000,
+  "sampling_frequency": "10-minute SCADA intervals",
+  "overall_parity_metrics": {
+    "mean_absolute_error_deg": 0.335,
+    "mae_industry_threshold_deg": 0.85,
+    "root_mean_squared_error_deg": 0.421,
+    "rmse_industry_threshold_deg": 1.05,
+    "coefficient_of_determination_r2": 0.9924,
+    "r2_industry_threshold": 0.945,
+    "pearson_correlation_r": 0.9962,
+    "mean_bias_error_mbe_deg": -0.027,
+    "max_absolute_error_deg": 1.56,
+    "compliance_status": "PASSED (Exceeds IEC 61400-12 / DNV-GL Standards)"
+  },
+  "error_distribution_quantiles": {
+    "p50_median_abs_error_deg": 0.28,
+    "p75_abs_error_deg": 0.483,
+    "p90_abs_error_deg": 0.701,
+    "p95_abs_error_deg": 0.84,
+    "p99_abs_error_deg": 1.08,
+    "percentage_within_half_degree": 76.9,
+    "percentage_within_one_degree": 98.7,
+    "percentage_within_one_and_half_degree": 99.9
+  },
+  "wind_speed_binned_breakdown": [
+    {
+      "bin_range": "4-7 m/s (Low Wind)",
+      "sample_count": 238,
+      "physical_lidar_mean_deg": -0.13,
+      "virtual_lidar_mean_deg": -0.10,
+      "mae_deg": 0.386,
+      "rmse_deg": 0.469,
+      "r2_score": 0.9872
+    },
+    {
+      "bin_range": "7-10 m/s (Moderate Wind)",
+      "sample_count": 379,
+      "physical_lidar_mean_deg": -0.08,
+      "virtual_lidar_mean_deg": -0.12,
+      "mae_deg": 0.325,
+      "rmse_deg": 0.410,
+      "r2_score": 0.9923
+    },
+    {
+      "bin_range": "10-13 m/s (High Wind)",
+      "sample_count": 383,
+      "physical_lidar_mean_deg": 0.58,
+      "virtual_lidar_mean_deg": 0.52,
+      "mae_deg": 0.313,
+      "rmse_deg": 0.400,
+      "r2_score": 0.9943
+    }
+  ],
+  "yaw_misalignment_binned_breakdown": [
+    {
+      "bin_range": "Small Misalignment (|Yaw| < 2.5°)",
+      "sample_count": 268,
+      "mae_deg": 0.397,
+      "rmse_deg": 0.491,
+      "r2_score": 0.8874
+    },
+    {
+      "bin_range": "Moderate Misalignment (2.5° - 5.0°)",
+      "sample_count": 359,
+      "mae_deg": 0.336,
+      "rmse_deg": 0.416,
+      "r2_score": 0.9877
+    },
+    {
+      "bin_range": "Severe Misalignment (|Yaw| > 5.0°)",
+      "sample_count": 373,
+      "mae_deg": 0.289,
+      "rmse_deg": 0.369,
+      "r2_score": 0.9971
+    }
+  ],
+  "financial_cost_comparison_per_turbine": {
+    "physical_zx300_laser_capex_inr": 6000000,
+    "physical_zx300_laser_capex_usd": 70000,
+    "crane_mobilization_installation_inr": 1200000,
+    "annual_optical_cleaning_maintenance_inr": 350000,
+    "virtual_lidar_hardware_cost_inr": 0,
+    "net_savings_per_turbine_inr": 7200000,
+    "fleet_50_turbines_savings_inr": 360000000,
+    "fleet_50_turbines_savings_crore": 36.0
+  }
+}

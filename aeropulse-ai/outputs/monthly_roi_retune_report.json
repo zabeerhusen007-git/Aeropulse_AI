@@ -1,0 +1,45 @@
+{
+  "closed_loop_report_title": "Monthly ROI & Autonomous Threshold Retune Report",
+  "total_verified_revenue_recovered_inr": 16378237.0,
+  "total_verified_revenue_recovered_lakh": 163.78,
+  "total_confirmed_repairs": 25,
+  "total_false_alarms": 17,
+  "field_crew_verified_precision_pct": 59.5,
+  "active_auto_retuned_thresholds": {
+    "pitch_asymmetry_threshold_deg": 1.06,
+    "thermal_excess_threshold_c": 8.8,
+    "vibration_threshold_ms2": 0.56
+  },
+  "recent_technician_audit_trail": [
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 0.98\u00b0."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0841",
+      "turbine": "KWF4",
+      "outcome": "CONFIRMED_REPAIR",
+      "inr_saved_month": 945000.0,
+      "notes": "Field crew confirmed and resolved fault on KWF4. Recovered \u20b9945,000/month."
+    },
+    {
+      "ticket_id": "SAP-PM-2026-0842",
+      "turbine": "KWF5",
+      "outcome": "FALSE_ALARM",
+      "inr_saved_month": 0.0,
+      "notes": "False alarm logged on KWF5. Pitch threshold auto-retuned to 1.06\u00b0."
+    }
+  ],
+  "system_status": "CLOSED-LOOP ACTIVE: Continuous Self-Improving ML Thresholds",
+  "precision_protection_mechanism": "Threshold autonomously relaxed to 1.06\u00b0 to filter edge turbulence noise and eliminate future false tickets while preserving 100% true fault capture."
+}

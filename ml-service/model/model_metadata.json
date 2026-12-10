@@ -1,0 +1,65 @@
+{
+  "pipeline_name": "The Wind Turbine Invisible Drag Detector",
+  "model_type": "XGBoostRegressor (Expected Normal Power)",
+  "target": "Actual_Power_kW (kW)",
+  "selected_potential_power_reference": "Potential power default PC (kW)",
+  "potential_power_coverage_summary": {
+    "Potential power default PC (kW)": {
+      "coverage_pct": 96.39,
+      "non_negative_pct": 96.39,
+      "median_kw": 340.06,
+      "max_kw": 2050.0
+    },
+    "Potential power learned PC (kW)": {
+      "coverage_pct": 96.39,
+      "non_negative_pct": 96.39,
+      "median_kw": 372.49,
+      "max_kw": 2058.75
+    }
+  },
+  "vane_consistency_diagnostics": {
+    "median_absolute_consistency_error_deg": 1.1995453834533123,
+    "mae_consistency_error_deg": 1.7717058378916477,
+    "p95_absolute_consistency_error_deg": 4.143019866943374,
+    "consistency_note": "Measured SCADA yaw signal, subject to wind-vane and nacelle-position sensor uncertainty. Relative vane comparison is an internal consistency check, not independent physical validation."
+  },
+  "hyperparameters": {
+    "n_estimators": 150,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "random_seed": 42
+  },
+  "healthy_cohort_rules": {
+    "max_absolute_yaw_deg": 4.0,
+    "min_power_ratio": 0.9,
+    "curtailment_checked": true,
+    "downtime_checked": true
+  },
+  "metrics_summary": {
+    "model_purpose": "Predict Expected_Normal_Power_kW under healthy operating conditions.",
+    "model_architecture": "XGBoostRegressor",
+    "best_iteration": 149,
+    "healthy_test_metrics": {
+      "num_samples": 18418,
+      "mae_kw": 18.552,
+      "rmse_kw": 29.937,
+      "r2_score": 0.9977
+    },
+    "all_eligible_test_metrics": {
+      "num_samples": 44091,
+      "mae_kw": 18.895,
+      "rmse_kw": 32.12,
+      "r2_score": 0.9974
+    },
+    "interpretation_disclaimer": "XGBoost expected normal power model measures baseline generation capacity. Accurate expected-power estimation corroborates power deficits, but does NOT prove yaw-diagnosis accuracy on its own."
+  },
+  "limitations": [
+    "Measured SCADA yaw error can itself include wind-vane and nacelle-position sensor uncertainty.",
+    "The cosine-cubed relationship estimates yaw-only loss under simplifying aerodynamic assumptions.",
+    "The equivalent yaw-loss angle is a power-inferred proxy, not a confirmed physical root cause.",
+    "Total power loss may have causes beyond yaw, including wakes, turbulence, weather, pitch/control issues, drivetrain issues, grid restrictions, and sensor error.",
+    "Potential-cause outputs are rule-based inspection hypotheses, not confirmed diagnoses.",
+    "Confirmed technician maintenance outcomes are required before training a true root-cause classification model.",
+    "This system generates decision-support tickets and must not autonomously command yaw hardware."
+  ]
+}

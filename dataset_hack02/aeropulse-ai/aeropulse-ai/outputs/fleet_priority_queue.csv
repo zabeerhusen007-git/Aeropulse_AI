@@ -1,0 +1,13 @@
+Priority,Turbine,Model,Status,Power Deficit (kW),Energy Bleed (₹/day),Wear Risk (₹/day),Total Daily Bleed (₹/day),Monthly Bleed (₹/month),Dispatch Crew,Primary Root Cause
+1,KWF4,Senvion MM92,P1-CRITICAL,350.0,31500.0,6300.0,37800.0,1134000.0,YES (Active Ticket),Static Yaw Misalignment
+1,KWF12,Senvion MM92 (2050 kW),P1-CRITICAL,370.0,33300.0,4200.0,37500.0,1125000.0,YES (Active Ticket),Static Yaw Misalignment
+1,KWF6,Senvion MM92,P1-CRITICAL,210.0,18900.0,9600.0,28500.0,855000.0,YES (Active Ticket),Gearbox Thermal & Tower Vibration
+2,KWF9,Senvion MM92 (2050 kW),P2-WARNING,190.0,17100.0,2400.0,19500.0,585000.0,YES (Active Ticket),Static Yaw Misalignment
+2,KWF2,Senvion MM92,P2-WARNING,165.0,14850.0,0.0,14850.0,445500.0,YES (Active Ticket),Upstream Wake Shadowing
+2,KWF3,Senvion MM92,P2-WARNING,110.0,9900.0,1500.0,11400.0,342000.0,YES (Active Ticket),Blade B Pitch Actuator Lag
+2,KWF8,Senvion MM92 (2050 kW),P2-WARNING,100.0,9000.0,0.0,9000.0,270000.0,YES (Active Ticket),Upstream Wake Shadowing
+99,KWF5,Senvion MM92,INTENTIONAL GRID CURTAILMENT,560.0,0.0,0.0,0.0,0.0,NO (Operational),Intentional Grid Curtailment
+5,KWF1,Senvion MM92,HEALTHY UPWIND REFERENCE,15.0,0.0,0.0,0.0,0.0,NO (Operational),None (Healthy Freestream Operation)
+5,KWF7,Senvion MM92 (2050 kW),HEALTHY UPWIND REFERENCE,12.0,0.0,0.0,0.0,0.0,NO (Operational),None (Healthy Freestream Operation)
+5,KWF10,Senvion MM92 (2050 kW),HEALTHY NORMAL OPERATION,12.0,0.0,0.0,0.0,0.0,NO (Operational),None (Healthy Freestream Operation)
+5,KWF11,Senvion MM92 (2050 kW),HEALTHY NORMAL OPERATION,15.0,0.0,0.0,0.0,0.0,NO (Operational),None (Healthy Freestream Operation)

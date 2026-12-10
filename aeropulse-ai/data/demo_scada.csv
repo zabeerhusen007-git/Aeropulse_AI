@@ -1,0 +1,13 @@
+Turbine_ID,Status,Latitude,Longitude,Wind_Speed_ms,Wind_Dir_deg,Nacelle_Dir_deg,Virtual_LiDAR_Yaw_Drift_deg,Expected_Power_kW,Actual_Power_kW,Power_Deficit_kW,Pitch_Asymmetry_deg,Bearing_Temp_C,Tower_Vib_ms2,Energy_Bleed_INR_day,Wear_Penalty_INR_day,Total_Daily_Bleed_INR,Primary_Root_Cause
+KWF4,Critical,52.4005,-0.941,11.2,270.0,277.4,7.4,1800,1450,350,0.8,76.0,0.52,31500,6300,37800,54% Static Yaw Drift (+7.4 deg) + 27% Wake Shadow (from KWF1)
+KWF12,Critical,52.3982,-0.9385,11.5,270.0,278.0,8.0,1850,1480,370,0.65,74.5,0.49,33300,4200,37500,Static Yaw Misalignment (+8.0 deg) + Asymmetric Blade Drag
+KWF6,Critical,52.399,-0.9402,10.8,269.5,274.3,4.8,1720,1510,210,0.3,78.5,0.58,18900,9600,28500,Gearbox Bearing Thermal Overheating (78.5C) + Tower Vibration
+KWF9,Warning,52.4021,-0.939,10.6,271.0,276.2,5.2,1680,1490,190,0.25,68.0,0.36,17100,2400,19500,Static Wind Vane Calibration Drift (+5.2 deg)
+KWF2,Warning,52.4012,-0.9425,9.4,270.0,270.8,0.8,1620,1455,165,0.2,64.0,0.28,14850,0,14850,Downstream Wake Shadowing (from KWF1 — Activate +6 deg Wake Steering)
+KWF3,Warning,52.4018,-0.9448,10.9,268.5,269.6,1.1,1740,1630,110,0.95,65.5,0.34,9900,1500,11400,Blade B Hydraulic Pitch Actuator Lag (0.95 deg asymmetry)
+KWF8,Warning,52.3975,-0.9415,9.6,270.2,271.1,0.9,1600,1500,100,0.18,63.0,0.24,9000,0,9000,Downstream Wake Shadowing (from KWF7)
+KWF5,Curtailed,52.3995,-0.946,11.0,270.0,270.4,0.4,1760,1200,560,6.8,59.0,0.14,0,0,0,Intentional Grid Curtailment (Feathered 6.8 deg — False Alarm Suppressed)
+KWF1,Healthy,52.4005,-0.9475,11.4,270.0,270.3,0.3,1820,1805,15,0.1,61.0,0.11,0,0,0,Healthy Upwind Freestream Reference Turbine
+KWF7,Healthy,52.3975,-0.947,11.3,269.8,270.0,0.2,1810,1798,12,0.12,60.5,0.12,0,0,0,Healthy Upwind Freestream Reference Turbine
+KWF10,Healthy,52.403,-0.943,10.7,270.5,270.9,0.4,1700,1688,12,0.15,62.0,0.13,0,0,0,Healthy Normal Operation (Verified Clean via Open-Meteo API)
+KWF11,Healthy,52.4028,-0.9465,10.9,270.1,269.8,-0.3,1730,1715,15,0.11,61.5,0.12,0,0,0,Healthy Normal Operation (Verified Clean via Open-Meteo API)

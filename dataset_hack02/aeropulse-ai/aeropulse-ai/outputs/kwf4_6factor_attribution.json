@@ -1,0 +1,70 @@
+{
+  "turbine_id": "KWF4",
+  "model": "Senvion MM92",
+  "latitude": 52.4005,
+  "longitude": -0.941,
+  "operational_status": "P1-CRITICAL",
+  "dispatch_priority": 1,
+  "power_deficit_kw": 350.0,
+  "expected_power_kw": 1800.0,
+  "actual_power_kw": 1450.0,
+  "ppa_tariff_inr_kwh": 3.75,
+  "energy_bleed_inr_day": 31500.0,
+  "hardware_wear_penalty_inr_day": 6300.0,
+  "total_daily_bleed_inr": 37800.0,
+  "monthly_projected_loss_inr": 1134000.0,
+  "is_curtailed": false,
+  "suppress_alarm": false,
+  "attribution_breakdown": [
+    {
+      "domain": "Static Yaw Misalignment",
+      "percentage": 54.0,
+      "kw_loss": 189.0,
+      "inr_bleed_day": 17010.0,
+      "physics_detail": "+7.40\u00b0 drift caught via Upwind Fleet Consensus",
+      "severity": "CRITICAL"
+    },
+    {
+      "domain": "Upstream Wake Shadowing",
+      "percentage": 27.0,
+      "kw_loss": 94.5,
+      "inr_bleed_day": 8505.0,
+      "physics_detail": "Downstream wake turbulence from upwind anchor",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "Blade B Pitch Actuator Lag",
+      "percentage": 11.0,
+      "kw_loss": 38.5,
+      "inr_bleed_day": 3465.0,
+      "physics_detail": "0.80\u00b0 pitch asymmetry between blades",
+      "severity": "HIGH"
+    },
+    {
+      "domain": "Gearbox Thermal & Tower Vibration",
+      "percentage": 8.0,
+      "kw_loss": 28.0,
+      "inr_bleed_day": 2520.0,
+      "wear_bleed_inr_day": 6300.0,
+      "physics_detail": "76.0\u00b0C main bearing temp, 0.520 m/s\u00b2 tower vibration",
+      "severity": "CRITICAL"
+    },
+    {
+      "domain": "Weather / Air Density / Icing",
+      "percentage": 0.0,
+      "kw_loss": 0.0,
+      "inr_bleed_day": 0.0,
+      "physics_detail": "Verified clean via Open-Meteo Live API: 14.2\u00b0C, 1015 hPa, \u03c1 = 1.23 kg/m\u00b3, Icing = False",
+      "severity": "NOMINAL"
+    },
+    {
+      "domain": "Intentional Grid Curtailment",
+      "percentage": 0.0,
+      "kw_loss": 0.0,
+      "inr_bleed_day": 0.0,
+      "physics_detail": "No utility grid ceiling active on asset",
+      "severity": "NOMINAL"
+    }
+  ],
+  "copilot_remedy": "1. Connect calibrator to nacelle ultrasonic wind vane; zero out +7.40\u00b0 sensor drift bias.\n2. Activate farm-level Active Wake Steering on upwind anchor (+6.0\u00b0 yaw offset) to steer wake away.\n3. Inspect Blade B hydraulic pitch actuator proportional valve for 0.80\u00b0 asymmetry.\n4. Draw lubrication sample from main bearing sump (76.0\u00b0C) and inspect tower accelerometers (0.52 m/s\u00b2)."
+}

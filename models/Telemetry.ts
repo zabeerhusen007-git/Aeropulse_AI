@@ -1,0 +1,2 @@
+import mongoose,{Schema,models,model} from 'mongoose';
+const S=new Schema({dataSource:String,turbineId:String,timestamp:Date,windSpeed:Number,densityAdjustedWindSpeed:Number,windDirection:Number,nacelleYaw:Number,relativeYawOffset:Number,activePowerKW:Number,theoreticalPowerKW:Number,potentialPowerKW:Number,bladePitchDegrees:Number,rotorSpeedRPM:Number,generatorRPM:Number,ambientTemperatureC:Number,mlExpectedPowerKW:Number,mlResidualKW:Number,turbulenceIntensity:Number,airDensity:Number},{collection:'scada_telemetry'});export default models.Telemetry||model('Telemetry',S);

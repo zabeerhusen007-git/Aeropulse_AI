@@ -1,0 +1,7 @@
+Turbine_ID,Latitude,Longitude,Model,Rated_Power_kW,Rotor_Diameter_m,Hub_Height_m,Cut_In_Speed_ms,Rated_Speed_ms,Cut_Out_Speed_ms,Role
+KWF1,52.401,-0.954,Senvion MM92,2050.0,92.5,68.5,3.0,12.5,25.0,Upwind Freestream Reference
+KWF2,52.4008,-0.9465,Senvion MM92,2050.0,92.5,68.5,3.0,12.5,25.0,Mid-Farm Downwind Wake Sensor
+KWF3,52.405,-0.942,Senvion MM92,2050.0,92.5,68.5,3.0,12.5,25.0,North Flank Sensor
+KWF4,52.4005,-0.938,Senvion MM92,2050.0,92.5,68.5,3.0,12.5,25.0,Deep Downwind Shadowed Asset (Critical)
+KWF5,52.396,-0.944,Senvion MM92,2050.0,92.5,68.5,3.0,12.5,25.0,South Grid Feeder (Curtailment Test)
+KWF6,52.3965,-0.936,Senvion MM92,2050.0,92.5,68.5,3.0,12.5,25.0,South-East Downwind Asset (High Wear)

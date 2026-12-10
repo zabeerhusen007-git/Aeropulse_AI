@@ -1,0 +1,12 @@
+node_modules
+.next
+.next-production
+.env*
+!.env.example
+npm-debug.log*
+.venv
+.venv-ml
+.ml-deps
+.pip-tmp
+__pycache__
+*.tsbuildinfo

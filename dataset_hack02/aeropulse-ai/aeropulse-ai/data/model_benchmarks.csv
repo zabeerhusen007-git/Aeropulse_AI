@@ -1,0 +1,4 @@
+Model Architecture,R² Score,RMSE (kW),MAE (kW),Inference Speed (ms),Production Selected
+Linear Regression (IEC Baseline),0.9207,117.84,95.61,0.4,No (Underfits Aerodynamic Cubic Curve)
+Random Forest Regressor (Ensemble),0.9997,7.37,2.71,8.2,No (Suboptimal Edge Extrapolation)
+XGBoost Regressor (AeroPulse Core),0.9979,19.32,10.67,1.2,"YES (R² >= 0.8840, Deployed)"

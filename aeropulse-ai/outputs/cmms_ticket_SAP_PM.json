@@ -1,0 +1,57 @@
+{
+  "work_order_id": "SAP-PM-2026-0841",
+  "cmms_target_systems": [
+    "SAP PM",
+    "IBM Maximo Enterprise",
+    "Jira Service Management"
+  ],
+  "asset_id": "KWF4",
+  "turbine_model": "Senvion MM92",
+  "gps_coordinates": "52.4005\u00b0N, -0.941\u00b0W",
+  "severity_level": "P1-CRITICAL",
+  "dispatch_priority": 1,
+  "reported_financial_bleed_inr_day": 37800.0,
+  "reported_energy_bleed_inr_day": 31500.0,
+  "reported_wear_risk_inr_day": 6300.0,
+  "primary_root_cause": "Static Yaw Misalignment",
+  "multi_physics_root_cause_waterfall": [
+    {
+      "domain": "Static Yaw Misalignment",
+      "percentage": 54.0,
+      "kw_loss": 189.0,
+      "inr_bleed_day": 17010.0,
+      "diagnostic_finding": "+7.40\u00b0 drift caught via Upwind Fleet Consensus"
+    },
+    {
+      "domain": "Upstream Wake Shadowing",
+      "percentage": 27.0,
+      "kw_loss": 94.5,
+      "inr_bleed_day": 8505.0,
+      "diagnostic_finding": "Downstream wake turbulence from upwind anchor"
+    },
+    {
+      "domain": "Blade B Pitch Actuator Lag",
+      "percentage": 11.0,
+      "kw_loss": 38.5,
+      "inr_bleed_day": 3465.0,
+      "diagnostic_finding": "0.80\u00b0 pitch asymmetry between blades"
+    },
+    {
+      "domain": "Gearbox Thermal & Tower Vibration",
+      "percentage": 8.0,
+      "kw_loss": 28.0,
+      "inr_bleed_day": 2520.0,
+      "diagnostic_finding": "76.0\u00b0C main bearing temp, 0.520 m/s\u00b2 tower vibration"
+    }
+  ],
+  "step_by_step_technician_checklist": [
+    "[ ] 1. Execute Lock-Out / Tag-Out (LOTO) on primary electrical & yaw drive breaker panels.",
+    "[ ] 2. Connect calibrator to nacelle ultrasonic wind vane; zero out internal sensor drift (+7.40\u00b0 drift caught via Upwind Fleet Consensus).",
+    "[ ] 3. Confirm Active Wake Steering PLC gateway link with upwind anchor asset.",
+    "[ ] 4. Inspect Blade B hydraulic pitch actuator proportional valve; verify stroke range (0\u00b0-90\u00b0).",
+    "[ ] 5. Draw lubrication sample from main bearing sump for ferrographic spectro-chemical analysis.",
+    "[ ] 6. Re-torque tower flange accelerometers and verify electrical grounding shield.",
+    "[ ] 7. Verify post-maintenance telemetry consensus before releasing asset back to automatic grid dispatch."
+  ],
+  "work_order_status": "DISPATCHED_TO_FIELD_CREW"
+}
